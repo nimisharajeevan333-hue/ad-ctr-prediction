@@ -3,7 +3,7 @@
 A beginner machine learning project that tries to predict whether a user clicks an online ad, plus an Excel dashboard summarising the data.
 
 ## Dataset
-- File: `adsclicking.csv` (source: **add the website or author here**)
+- File: `adsclicking.csv` (source: **Kaggle**)
 - 2,000 users, 9 columns: Age, Gender, Income, Location, Device, Interest_Category, Time_Spent_on_Site, Number_of_Pages_Viewed, Click
 - Target: `Click` (1 = clicked, 0 = did not click). 994 clicks, a 49.7% click rate, so the classes are almost perfectly balanced.
 
